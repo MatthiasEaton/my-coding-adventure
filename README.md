@@ -26,10 +26,10 @@ Add your coding entries and track your progress.
 Data is saved in the browser’s local storage.
 
 Technologies Used
--HTML5
--CSS3
--JavaScript (ES6+)
--Firebase (planned)
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- Firebase (planned)
 
 ## Contributing
 Contributions are welcome! Feel free to open issues or submit pull requests.
