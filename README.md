@@ -4,7 +4,7 @@ A simple web project showcasing my coding skills and progress.
 
 ## Demo
 
-Check out the live demo here: [Demo Link](https://your-demo-url.com)
+Demo coming soon!
 
 ## Features
 
@@ -16,7 +16,7 @@ Check out the live demo here: [Demo Link](https://your-demo-url.com)
 
 1. Clone the repository:
 
-git clone https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME.git
+git clone [https://github.com/MatthiasEaton/my-coding-adventure](https://github.com/MatthiasEaton/my-coding-adventure)
 
 2. Open index.html in your browser to run the project locally.
 
