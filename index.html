@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Coding Adventure</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+    <header>
+        <h1>My Coding Adventure</h1>
+        <button id="add-entry-btn">Add Entry</button>
+    </header>
+    <main>
+        <section id="entry-form-section" class="hidden form-area">
+            <form id="entry-form">
+                <label>Date: <input type="date" id="date" required></label><br>
+                <label>Time spent:
+                    <input type="number" id="hours" min="0" placeholder="Hours">
+                    <input type="number" id="minutes" min="0" placeholder="Minutes">
+                </label><br>
+                <label>Title: <input type="text" id="title"></label><br>
+                <label>Notes:<br>
+                    <textarea id="notes" rows="4" placeholder="Any notes on your session today?"></textarea>
+                </label><br>
+                <div class="mood-selection">
+                    <p>How was your session?</p>
+                    <label>
+                        <input type="radio" name="satisfaction" value="happy" hidden>
+                        <img src="images/happy.png" alt="Happy" class="mood-icon">
+                    </label>
+                    <label>
+                        <input type="radio" name="satisfaction" value="neutral" hidden>
+                        <img src="images/neutral.png" alt="Neutral" class="mood-icon">
+                    </label>
+                    <label>
+                        <input type="radio" name="satisfaction" value="sad" hidden>
+                        <img src="images/sad.png" alt="Sad" class="mood-icon">
+                    </label>
+                </div>
+                <div class="celebration-toggle">
+                    <p>Celebrate something today?</p>
+                    <button type="button" id="celebrate-btn">
+                        <img src="images/celebrate.png" alt="Celebrate" class="celebrate-icon" id="celebrate-icon">
+                    </button>
+                </div>
+                    <br>
+                <button type="submit" id="save-entry-btn">Submit Entry</button>
+            </form>
+        </section>
+        <div id="entries-display-wrapper">
+            <h2 class="entries-title">Previous Entries</h2>
+        <section id="entries-display">
+
+        </section>
+        <button id="expand-entries-btn">Show more</button>
+        <button id="collapse-entries-btn" class="hidden">Show less</button>
+        </div>
+
+        <section id="graph-section">
+            <h2>Time Spent Coding</h2>
+            <div>
+                <button data-view="week" class="graph-view-btn">Week</button>
+                <button data-view="month" class="graph-view-btn">Month</button>
+                <button data-view="year" class="graph-view-btn">Year</button>
+            </div>
+            <div id="graph-period-label" class="graph-label"></div>
+            <div id="graph-controls">
+                <div id="week-buttons">
+                <button id="prev-week-btn">⬅ Previous Week</button>
+                <button id="next-week-btn">Next Week ➡</button>
+                </div>
+                <div id="month-buttons" style="display: none;">
+                    <button id="prev-month-btn">⬅ Previous Month</button>
+                    <button id="next-month-btn">Next Month ➡</button>
+                </div>
+                </div>
+            </div>
+            <canvas id="time-graph"></canvas>
+        </section>
+
+    </main>
+        <footer>
+            <p id="footer-quote">"Never give up, never surrender!" - Captain Taggart</p>
+            <p id="total-time-display">Total time spent: <span id="total-time">0h 0m</span></p>
+        </footer>
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
