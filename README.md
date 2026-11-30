@@ -1,16 +1,20 @@
 # My Coding Adventure
 
-A simple web project showcasing my coding skills and progress.
+A personal web application that tracks my coding journey, logs hours spent programming, and visualizes my progress over time.
 
-## Demo
+## Live Demo
 
-Demo coming soon!
+[Click here to visit My Coding Adventure](https://my-coding-adventure-ef8ab.web.app/)
 
 ## Features
 
 - Responsive design for desktop and mobile
-- Uses modern HTML, CSS, and JavaScript
-- Stores data locally for now
+- Track and record coding hours
+- View coding activity by week, month, and year
+- Interactive graphs to visualize coding progress
+- Uses HTML, CSS, and JavaScript
+- Firebase Hosting for deployment
+- Stores coding entries locally in the browser
 
 ## Installation
 
